@@ -493,7 +493,7 @@
         <div class="doc-meta">
           <span class="mono">v1.1</span>
           <span>·</span>
-          <span>Vigente desde el 22 de septiembre de 2026 · actualizado el 13 de noviembre de 2026</span>
+          <span>Vigente desde el 22 de septiembre de 2026 · actualizado el 14 de noviembre de 2026</span>
           <span>·</span>
           <span>Ley 1581 de 2012 y Decreto 1377 de 2013 (Colombia)</span>
         </div>
@@ -506,6 +506,7 @@
           <li>Usamos tu <b>ubicación</b> para el pronóstico y los avisos de tu zona. Para avisarte con la app cerrada, tu teléfono se anota a los avisos de tu puerto o de una zona amplia (unos 50 km), no de tu posición exacta.</li>
           <li>Usamos <b>Google</b> para iniciar sesión y nuestro propio <b>servidor</b> (alojado en Hetzner, Alemania) para guardar tu información entre dispositivos.</li>
           <li>Usamos <b>PostHog</b> (analítica de uso) y <b>Sentry</b> (reporte de fallos) para mejorar la app — con un identificador anónimo del teléfono, nunca tu nombre ni tu correo.</li>
+          <li>Usamos la medición de <b>Meta</b> (Facebook) solo para saber cuántas instalaciones traen nuestros anuncios: recibe el identificador de publicidad del teléfono, nunca tu nombre, tu correo ni tu ubicación.</li>
           <li>Si eliminas tu cuenta, tus datos <b>dejan de estar disponibles de inmediato</b> y se <b>borran en definitivo a los 30 días</b>.</li>
           <li>Puedes pedirnos conocer, corregir o eliminar tus datos cuando quieras — <b>con o sin la app instalada</b>.</li>
         </ul>
@@ -599,7 +600,7 @@
           <li>Cuando navegas hacia un punto de pesca en el GPS, mostrarte el mar que habría en el camino a la hora en que pasarías («mar en el camino», ver DIMAR en la sección 5).</li>
           <li>Entender qué partes de la app se usan y corregir fallas técnicas, con herramientas de analítica y monitoreo (ver sección 5).</li>
         </ul>
-        <p>No usamos tus datos para publicidad ni los vendemos a terceros.</p>
+        <p>No vendemos tus datos a terceros ni los usamos para mostrarte publicidad según tus intereses. Las promociones de negocios locales (marcadas como <span class="mono">PATROCINADO</span>) se eligen por tu puerto o tu zona y por tu perfil (pescador o no), no por tu historial ni por otros datos personales. Lo único que compartimos con fines de publicidad es la medición de Meta (sección 5): saber si una instalación vino de un anuncio de Zarpe Seguro en Facebook o Instagram.</p>
       </section>
 
       <section id="p-5">
@@ -617,6 +618,7 @@
               <tr><td>DIMAR (radioavisos y pronóstico SIPSEM)</td><td>Fuente de los radioavisos, los avisos oficiales y el pronóstico del mar que mostramos en la app. Solo cuando navegas hacia un punto de pesca en el GPS, <b>nuestro servidor</b> le pide el pronóstico de la ruta con la posición de salida y la del punto («mar en el camino») — sin tu nombre, tu correo ni tu cuenta, y sin que DIMAR vea tu teléfono. La ruta no se guarda: queda solo en la memoria del servidor hasta 30 minutos, para no repetir la consulta</td></tr>
               <tr><td>PostHog (analítica de producto)</td><td>Entiende qué partes de la app se usan y si las alertas funcionan. Recibe un identificador anónimo del teléfono, generado por la app — nunca tu nombre, tu correo ni tu cuenta de Google</td></tr>
               <tr><td>Sentry (reporte de fallos)</td><td>Recibe un reporte técnico automático cuando la app falla — modelo del teléfono, versión de Android y los pasos previos al error — para poder corregirlo</td></tr>
+              <tr><td>Meta Platforms (medición de anuncios de Facebook e Instagram)</td><td>Cuando instalas y abres la app, el SDK de Meta le avisa a Meta con el <b>identificador de publicidad</b> del teléfono y datos técnicos (modelo, versión de Android, idioma), para que Meta nos diga cuántas instalaciones trajo un anuncio de Zarpe Seguro. No recibe tu nombre, tu correo, tu cuenta de Google, tu ubicación ni lo que haces en la app. Puedes borrar o restablecer ese identificador en los ajustes de tu teléfono (Google › Anuncios)</td></tr>
               <tr><td>Tu contacto de emergencia</td><td>Recibe un SMS con tu ubicación solo si activas el SOS y tú envías el mensaje que la app deja listo. El SMS lo envía tu operador de telefonía, no Zarpe Seguro</td></tr>
               <tr><td>Líneas de emergencia (146, 123 y otras)</td><td>Solo si llamas desde la pantalla SOS. La llamada la haces tú desde el teléfono; la app no les envía datos</td></tr>
             </tbody>
@@ -627,7 +629,7 @@
 
       <section id="p-6">
         <h2><span class="num">06</span>Transferencia internacional de datos</h2>
-        <p>Nuestro servidor está en Alemania (Hetzner, Unión Europea, donde rige el Reglamento General de Protección de Datos). Google Firebase, Neon, PostHog y Sentry pueden almacenar tu información en servidores fuera de Colombia (Estados Unidos). Esta transferencia es necesaria para prestarte el servicio y se realiza con proveedores que cuentan con medidas de seguridad reconocidas internacionalmente.</p>
+        <p>Nuestro servidor está en Alemania (Hetzner, Unión Europea, donde rige el Reglamento General de Protección de Datos). Google Firebase, Neon, PostHog, Sentry y Meta pueden almacenar tu información en servidores fuera de Colombia (Estados Unidos). Esta transferencia es necesaria para prestarte el servicio y se realiza con proveedores que cuentan con medidas de seguridad reconocidas internacionalmente.</p>
       </section>
 
       <section id="p-7">
@@ -681,7 +683,7 @@
 
 <footer>
   <span>© 2026 Zarpe Seguro</span>
-  <span class="mono">v1.3 · actualizado 2026-11-13</span>
+  <span class="mono">v1.4 · actualizado 2026-11-14</span>
 </footer>
 
 <script>
